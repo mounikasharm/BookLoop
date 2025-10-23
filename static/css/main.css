@@ -1,0 +1,108 @@
+.thumbnail {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+}
+
+.thumbnail:hover {
+    transform: scale(1.03);
+}
+
+.product {
+    border-radius: 15px;
+    padding: 1.5em;
+    background: #ffffff;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.05);
+    transition: box-shadow 0.3s ease;
+    margin-top: 20px;
+}
+
+.product:hover {
+    box-shadow: 0 12px 24px rgba(0,0,0,0.1);
+}
+
+.btn {
+    border-radius: 8px;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.add-btn:hover {
+    background-color: #ffc107;
+    color: #000;
+}
+
+.btn-outline-primary:hover {
+    background-color: #0d6efd;
+    color: white;
+}
+
+.btn-outline-success:hover {
+    background-color: #198754;
+    color: white;
+}
+
+h6, h4 {
+    margin: 0.5em 0;
+}
+
+.row {
+    margin-top: 30px;
+}
+/* =======================================================================
+   PRODUCT GRID — additions on top of TemplateMo 556 Catalog‑Z
+   =======================================================================*/
+
+/* ---------- 2‑A PRODUCT IMAGE ---------- */
+.tm-product-img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.10);
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+.tm-product-img:hover {
+    transform: scale(1.04);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.20);
+}
+
+/* ---------- 2‑B PRODUCT CARD ---------- */
+.tm-product-card {
+    margin-top: 15px;
+    background: linear-gradient(145deg, #ffffff, #f0f0f0);
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    transition: transform .3s ease;
+}
+.tm-product-card:hover { transform: translateY(-5px); }
+
+/* ---------- 2‑C TITLES & PRICE ---------- */
+.tm-product-title  { font-weight:600; color:#333; margin-bottom:10px; }
+.tm-product-price  { color:#000; font-weight:700; font-size:1.35rem; }
+
+/* ---------- 2‑D BUTTONS (inherits TemplateMo .btn) ---------- */
+.btn-cart, .btn-go-cart, .btn-view {
+    border:none;
+    padding:8px 14px;
+    border-radius:10px;
+    font-weight:500;
+    transition:background .3s ease;
+}
+
+.btn-cart    { background:#ff9800; color:#fff; }
+.btn-cart:hover    { background:#fb8c00; }
+
+.btn-go-cart { background:#2196f3; color:#fff; }
+.btn-go-cart:hover { background:#1976d2; }
+
+.btn-view    { background:#4caf50; color:#fff; }
+.btn-view:hover    { background:#388e3c; }
+
+/* ---------- 2‑E RESPONSIVE TWEAK ---------- */
+@media (max-width: 575px) {
+    .tm-product-img { height: 220px; }
+}

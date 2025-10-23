@@ -1,0 +1,15 @@
+{% extends "store/main.html" %}
+
+{% block content %}
+<div class="row justify-content-center">
+  <div class="col-md-6">
+    <h3 class="mb-4">Submit Old Book</h3>
+    <form method="POST" enctype="multipart/form-data">
+      {% csrf_token %}
+      {{ form.as_p }}
+      <button type="submit" class="btn btn-success">Save Book</button>
+      <a href="{% url 'cart' %}" class="btn btn-link">Back to Cart</a>
+    </form>
+  </div>
+</div>
+{% endblock %}
